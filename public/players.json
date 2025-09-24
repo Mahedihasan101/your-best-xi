@@ -1,0 +1,134 @@
+[
+  {
+    "player_name": "Hardik Pandya",
+    "country": "India",
+    "all_rounder_rating": 237,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Medium-Fast",
+    "prize": "Gold",
+    "prize_usd": 150000,
+    "prize_usd_official": 15000,
+    "player_image": "https://i.ibb.co.com/Lzf9LvTz/pandya.webp"
+  },
+  {
+    "player_name": "Mohammad Nabi",
+    "country": "Afghanistan",
+    "all_rounder_rating": 213,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Offbreak",
+    "prize": "Silver",
+    "prize_usd": 100000,
+    "prize_usd_official": 10000,
+    "player_image": "https://i.ibb.co.com/6RbJ9fzD/Mohammad-nabi.jpg"
+  },
+  {
+    "player_name": "Sikandar Raza",
+    "country": "Zimbabwe",
+    "all_rounder_rating": 210,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Offbreak",
+    "prize": "Bronze",
+    "prize_usd": 50000,
+    "prize_usd_official": 5000,
+    "player_image": "https://i.ibb.co.com/dJKMvVgC/sikandar-raza.jpg"
+  },
+  {
+    "player_name": "Dipendra Singh Airee",
+    "country": "Nepal",
+    "all_rounder_rating": 209,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Offbreak",
+    "prize": "Platinum",
+    "prize_usd": 250000,
+    "prize_usd_official": 20000,
+    "player_image": "https://i.ibb.co.com/6R1mhDNf/dipendra-singh.jpg"
+  },
+  {
+    "player-name": "Roston Chase",
+    "country": "West Indies",
+    "all_rounder_rating": 196,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Offbreak",
+    "prize": "Gold",
+    "prize_usd": 150000,
+    "prize_usd_official": 15000,
+    "player_image": "https://i.ibb.co.com/TD0jBBHh/roston-chase.jpg"
+  },
+  {
+    "player_name": "Saim Ayub",
+    "country": "Pakistan",
+    "all_rounder_rating": 196,
+    "batting_style": "Left-Hand Bat",
+    "bowling_style": "Right-Arm Medium-Fast",
+    "prize": "Silver",
+    "prize_usd": 100000,
+    "prize_usd_official": 10000,
+    "player_image": "https://i.ibb.co.com/7dw6FZNZ/saim-ayub.jpg"
+  },
+  {
+    "player_name": "Liam Livingstone",
+    "country": "England",
+    "all_rounder_rating": 189,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Legbreak, Right-Arm Offbreak",
+    "prize": "Bronze",
+    "prize_usd": 50000,
+    "prize_usd_official": 5000,
+    "player_image": "https://i.ibb.co.com/h0d2Xfk/liam-livingstone.jpg"
+  },
+  {
+    "player_name": "Wanindu Hasaranga",
+    "country": "Sri Lanka",
+    "all_rounder_rating": 185,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Legbreak",
+    "prize": "Platinum",
+    "prize_usd": 250000,
+    "prize_usd_official": 20000,
+    "player_image": "https://i.ibb.co.com/j9nj12Ky/wanindu-hasaranga.jpg"
+  },
+  {
+    "player_name": "Romario Shepherd",
+    "country": "West Indies",
+    "all_rounder_rating": 183,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Fast-Medium",
+    "prize": "Gold",
+    "prize_usd": 150000,
+    "prize_usd_official": 15000,
+    "player_image": "https://i.ibb.co.com/hRWXPZf0/Romario-shepherd.jpg"
+  },
+  {
+    "player_name": "Marcus Stoinis",
+    "country": "Australia",
+    "all_rounder_rating": 179,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Medium",
+    "prize": "Silver",
+    "prize_usd": 100000,
+    "prize_usd_official": 10000,
+    "player_image": "https://i.ibb.co.com/pB2kdbtj/Marcus-stoinis.jpg"
+  },
+  {
+    "player_name": "Aiden Markram",
+    "country": "South Africa",
+    "all_rounder_rating": 164,
+    "batting_style": "Right-Hand Bat",
+    "bowling_style": "Right-Arm Offbreak",
+    "prize": "Bronze",
+    "prize_usd": 50000,
+    "prize_usd_official": 5000,
+    "player_image": "https://i.ibb.co.com/BKQPpHF4/Aiden-Markram.jpg"
+  },
+  {
+    "player_name": "Axar Patel",
+    "country": "India",
+    "all_rounder_rating": 163,
+    "batting_style": "Left-Hand Bat",
+    "bowling_style": "Slow Left-Arm Orthodox",
+    "prize": "Platinum",
+    "prize_usd": 250000,
+    "prize_usd_official": 20000,
+    "player_image": "https://i.ibb.co.com/xKxcfdCz/Axar-patel.jpg"
+  }
+]
